@@ -1,1 +1,2 @@
 # Influence-Evolution-Modeling-in-Dynamic-Social-Networks-Using-Temporal-Graph-Analytics
+This project models and visualizes how user influence evolves over time within social networks using Temporal Graph Neural Networks (TGNNs). The system dynamically tracks behavioral patterns, sentiment changes, and engagement metrics to identify emerging and declining influencers. A Flask-based dashboard presents real-time influence trajectories through interactive visualizations for deeper insight into network dynamics.
